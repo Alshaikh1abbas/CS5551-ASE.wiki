@@ -6,6 +6,8 @@ In our first lab our goal was to:
 1. +++
 2. +++
 3. +++
+Step 1: Install below softwares/technologies:a.GitHub desktop and Gitshellb.Zen Hub Pluginc.Creatly accountd.Web storm e.Bracketsf.Ionic CLIg.Node and NPMStep 
+2:  Capture screenshots for proof of installation for each software. Also create a wiki page for Lab-1 with the screen shots and small write up related to the installation.
 
 
 # Workflow:
