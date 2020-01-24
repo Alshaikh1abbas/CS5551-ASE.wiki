@@ -46,7 +46,7 @@ In our first lab our goal was to:
 
 
 # For video check this link below : 
-in this Lab there is no video require so far.
+[Click Link](https://youtu.be/4brpymlzxPs)
 
 # Evaluation & Discussion:
 First, I faced issue installing apps but i manged to solve them very quick.
