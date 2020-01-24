@@ -1,6 +1,7 @@
 # Github links:
 **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
-**Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
+
+**Jonathan Wolf https://github.com/Alshaikh1abbas/CS5551-ASE**
 
 # Requirements:
 In our first lab our goal was to:
@@ -18,6 +19,7 @@ In our first lab our goal was to:
 
 
 # Screenshots:
+
 **Gitshell**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/Gitshell_pic_0.png)
 
