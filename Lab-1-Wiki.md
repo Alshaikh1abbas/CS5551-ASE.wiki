@@ -9,7 +9,6 @@ In our first lab our goal was to:
 2. Capture screenshots for proof of installation for each software.
 3. Create a wiki page for Lab-1 with the screen shots and small write up related to the installation.
  
-
 # Workflow:
 1. 1st, Install GitHub on my laptop and connected to my account.
 2. Then, I signed up for Zen Hub and Creatly.
@@ -21,6 +20,7 @@ In our first lab our goal was to:
 # Screenshots:
 
 **Gitshell**
+
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/Gitshell_pic_0.png)
 
 **Github**
