@@ -19,13 +19,13 @@ In our first lab our goal was to:
 
 # Screenshots:
 *** Gitshell**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/Gitshell_pic_0.png)
 
 *** Github**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/github_pic_1.png)
 
 *** Zenhub**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/zenhub_pic_2.png)
 
 *** Creately**
 
