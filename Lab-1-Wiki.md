@@ -1,6 +1,6 @@
 # Github links:
-Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
-Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+**Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
+**Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 
 # Requirements:
 In our first lab our goal was to:
@@ -18,29 +18,29 @@ In our first lab our goal was to:
 
 
 # Screenshots:
-*** Gitshell**
+**Gitshell**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/Gitshell_pic_0.png)
 
-*** Github**
+**Github**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/github_pic_1.png)
 
-*** Zenhub**
+**Zenhub**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/zenhub_pic_2.png)
 
-*** Creately**
+**Creately**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/creately_pic_3.png)
 
-*** Webstorm**
+**Webstorm**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/webstorm_pic_4.png)
 
-*** Brackets**
+**Brackets**
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/brackets_pic_5.png)
 
-*** Node**
+**Node**
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/node_pic_6.png)
 
-
-*** Ionic**
-
+**Ionic**
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/Ionic_pic_7.png)
 
 
 # For video check this link below : 
