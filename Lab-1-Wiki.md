@@ -1,6 +1,6 @@
 # Github links:
-https://github.com/Alshaikh1abbas/CS5551-ASE
-
+Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
+Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE
 
 # Requirements:
 In our first lab our goal was to:
@@ -28,13 +28,13 @@ In our first lab our goal was to:
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/zenhub_pic_2.png)
 
 *** Creately**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/creately_pic_3.png)
 
 *** Webstorm**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/webstorm_pic_4.png)
 
 *** Brackets**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_1/brackets_pic_5.png)
 
 *** Node**
 
