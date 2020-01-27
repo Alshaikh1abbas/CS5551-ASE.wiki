@@ -1,7 +1,7 @@
 # Github links:
 **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 
-**Jonathan Wolf https://github.com/Alshaikh1abbas/CS5551-ASE**
+**Jonathan Wolf https://github.com/JAWolfe04**
 
 # Requirements:
 In our first lab our goal was to:
