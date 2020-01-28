@@ -1,7 +1,7 @@
 # Github links:
 **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 
-**Claude Aloumon https://github.com/aloumon/CS5551-ASE.git**
+**Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
 # Requirements:
 In our first lab our goal was to:
@@ -49,7 +49,7 @@ In our first lab our goal was to:
 [Click Link](https://youtu.be/4brpymlzxPs)
 
 # Evaluation & Discussion:
-First, I faced issue installing apps but i manged to solve them very quick.
+First, we faced issue installing apps but i manged to solve them very quick.
 
 # Conclusion:
-In conclusion, I was able to do Lab one with no issue or help.  
+In conclusion, we were able to do Lab one with no issue or help.  
