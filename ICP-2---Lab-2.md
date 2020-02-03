@@ -23,9 +23,9 @@ Create a single page application using bootstrap framework
 
 # Screenshots:
 **Searching result for Houston City**
-https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_2/in_houston.png
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_2/in_houston.png)
 **Searching result for Missouri City**
-https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_2/in_Missouri.png
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_2/in_Missouri.png)
 
 
 # For video check this link below : 
