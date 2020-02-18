@@ -9,12 +9,13 @@
 <br>Create a simple ionic application using any of the ionic templates<br>
 [tabs, sidemenu] and Make changes to the template to display<br>
 1. Login and Registration Activities.
-          **The application must have a sign up and login activities.**
+<br>**The application must have a sign up and login activities.**
 2. A Main page.
-          **The Page should be Mashup of at least Two Web Services (refer to the web services from the spreadsheet). One of them should be from the list of knowledge/Machine learning/AI services and that you haven’t used in your previous work.**
+<br>**The Page should be Mashup of at least Two Web Services (refer to the web services from the spreadsheet). One of them should be from the list of knowledge/Machine learning/AI services and that you haven’t used in your previous work.**
 3. Testing.
-          **Write at least 3-unit test cases related to your application**
-          **Deploy the application to android device/ web/ ionic lab**
+<br>**Write at least 3-unit test cases related to your application**
+<br>**Deploy the application to android device/ web/ ionic lab**
+
 
 ### Workflow:
 1. install ionic lab 
