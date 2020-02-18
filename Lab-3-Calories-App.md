@@ -1,14 +1,22 @@
-# Simple Ionic Application
-
+# Calories App
 
 ### Team Lab Details:
 * **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 * **Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
 ### Requirements:
-Create a single page application using bootstrap framework
-1. 
-2. 
+**Part-1:**<br>
+Login and Register pages:<br>
+Create login and register pages and implement local storage functionality on the register page.<br>
+A user needs to login to view the home page with part-2.<br>
+
+**Part-2:**<br>
+1. Create yourown necessary keys to complete assignment.<br>
+2. Make an application using *url-1 to display following info:<br>
+          Calories and serving weight in grams<br>
+3.Use Text to speech API using url-2 to speak out the searched keyword<br>
+
+
 
 ### Workflow:
 1. 1st, create html web page and customize it 
