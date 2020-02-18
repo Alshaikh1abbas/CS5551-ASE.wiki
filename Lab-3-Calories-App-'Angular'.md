@@ -38,13 +38,13 @@ Index.html
 
 ### Screenshots:
 
-**Login Page**
+**Login Page**<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/01.png)
-**Registration Page**
+**Registration Page**<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/02.png)
-**Main Page**
+**Main Page**<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/03.png)
-**Nutritional Info**
+**Nutritional Info**<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/04.png)
 
 ### For video check this link below : 
