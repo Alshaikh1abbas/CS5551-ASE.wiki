@@ -6,14 +6,14 @@
 * **Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
 ### Requirements:
-<br>Create a simple ionic application using any of the ionic templates<br>
-[tabs, sidemenu] and Make changes to the template to display
-<br>**1. Login and Registration Activities.**
+<br>_Create a simple ionic application using any of the ionic templates<br>_
+_[tabs, sidemenu] and Make changes to the template to display_
+<br><br>**1. Login and Registration Activities.**
 <br>The application must have a sign up and login activities.
-<br>**2. A Main page.**
+<br><br>**2. A Main page.**
 <br>The Page should be Mashup of at least Two Web Services.
 <br>One of them should be from the list of knowledge/Machine learning/AI services.
-<br>**3. Testing.**
+<br><br>**3. Testing.**
 <br>Write at least 3-unit test cases related to your application.
 <br>Deploy the application to android device/ web/ ionic lab.
 
