@@ -30,28 +30,22 @@ Index.html
    * fake-backend.ts
    * jwt.interceptor.ts
    * error.interceptor.ts
-
-
-3. 
-
-Call hourly forecast data using this API
-**`pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}`**
-3. Also, display the hourly forecast for 5 hours in the city entered using this API
-**`pro.openweathermap.org/data/2.5/forecast/hourly?zip={zip code},{country code}`**
-4. 4th, search for any city and see the results
+3. test the user Registration then Login Page.
+4. trying login with fake user.
+4. Search for any FOOD and see the results.
 5. Finally, created wiki report and took screenshots for each one of them and record YouTube video.
 
 
 ### Screenshots:
 
 **Login Page**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/01.png)
 **Registration Page**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/02.png)
 **Main Page**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/03.png)
 **Nutritional Info**
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_3/screenshots/04.png)
 
 ### For video check this link below : 
 [Click Link](https://www.youtube.com/watch?v=K8Z0OFGMPcY&feature=youtu.be)
