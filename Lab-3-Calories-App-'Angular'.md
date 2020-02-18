@@ -1,4 +1,4 @@
-# Calories App
+# Calories App (using Angular)
 
 ### Team Lab Details:
 * **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
@@ -14,13 +14,27 @@ A user needs to login to view the home page with part-2.<br>
 1. Create yourown necessary keys to complete assignment.<br>
 2. Make an application using *url-1 to display following info:<br>
           Calories and serving weight in grams<br>
-3.Use Text to speech API using url-2 to speak out the searched keyword<br>
+3. Use Text to speech API using url-2 to speak out the searched keyword<br>
 
 
 
 ### Workflow:
 1. 1st, create html web page and customize it 
-2. Call hourly forecast data using this API
+2. App Files Our application is based on those following angular files.
+Index.html
+   * app.module.ts
+   * app.component.html
+   * authentication.service.ts
+   * user.service.ts
+   * auth.guard.ts
+   * fake-backend.ts
+   * jwt.interceptor.ts
+   * error.interceptor.ts
+
+
+3. 
+
+Call hourly forecast data using this API
 **`pro.openweathermap.org/data/2.5/forecast/hourly?q={city name},{country code}`**
 3. Also, display the hourly forecast for 5 hours in the city entered using this API
 **`pro.openweathermap.org/data/2.5/forecast/hourly?zip={zip code},{country code}`**
@@ -29,21 +43,23 @@ A user needs to login to view the home page with part-2.<br>
 
 
 ### Screenshots:
-**Searching result for Houston City**
 
-**Searching result for Missouri City**
+**Login Page**
 
+**Registration Page**
+
+**Main Page**
+
+**Nutritional Info**
 
 
 ### For video check this link below : 
-[Click Link](======)
+[Click Link](https://www.youtube.com/watch?v=K8Z0OFGMPcY&feature=youtu.be)
 
 ### All Codes & Files in this link below : 
 [Click Link](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_3)
 
 
-
-
 ### Conclusion:
-In conclusion, we were able to do Lab 2 with some help and learn how to use API and bootstrap in webstorm app.  
+In conclusion, we were able to do Lab 3 with some help and learn how to use Angular and call for API functions.
 
