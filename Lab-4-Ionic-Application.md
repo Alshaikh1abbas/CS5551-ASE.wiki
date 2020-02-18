@@ -1,4 +1,4 @@
-# Simple Ionic Application
+## Simple Ionic Application
 
 
 ### Team Lab Details:
