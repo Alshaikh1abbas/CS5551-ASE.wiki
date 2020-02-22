@@ -17,11 +17,13 @@
 6. Run the app and take screenshots.
 7. Finally, created wiki report & and record YouTube video.
 
+### Screenshots of the link:
 
-### Screenshots:
-<br>**A Main page**<br>
-<br><br>**A Main page**<br>
-
+### Screenshots of the link:
+<br>**Link on desktop.**<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/from%20browser.png)
+<br><br>**Link on Phone.**<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/from%20phone.PNG)
 
 ### Object URL:<br>
 https://ase5551.s3.us-east-2.amazonaws.com/WeatherWebPage.html
