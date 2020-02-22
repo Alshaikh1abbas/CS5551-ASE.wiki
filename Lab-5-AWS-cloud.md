@@ -5,8 +5,7 @@
 * **Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
 ### Requirements:
-<br>
-
+* Please create cloud accounts (AWS or Google )and provision database and object storage.<br><br>
 
 ### Workflow:
 1. Create an AWS Account..
