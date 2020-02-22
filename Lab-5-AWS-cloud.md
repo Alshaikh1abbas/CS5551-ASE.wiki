@@ -9,13 +9,14 @@
 
 
 ### Workflow:
-1. install ionic lab.
-2. create app with ionic lab.
-3. Login and Registration Activities.
-4. Redesign the Main page.
-5. Testing the app login and pages.
-6. Run the app and take screenshots.
-7. Finally, created wiki report & and record YouTube video.
+1. Create an AWS Account..
+2. Create S3 buckets.
+3. Upload files on my bucket.
+4. Go to Bucket>Settings>Permissions , then make the bucket Public.
+5. Go to files again and again URL for needed file
+6. Testing the URL pages.
+7. Run the webpage and take screenshots.
+8. Finally, created wiki report & and record YouTube video.
 
 ### Screenshots of AWS Bucket:
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/account_bucket.png)
