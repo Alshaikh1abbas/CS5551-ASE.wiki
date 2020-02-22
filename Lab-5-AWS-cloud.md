@@ -17,8 +17,8 @@
 6. Run the app and take screenshots.
 7. Finally, created wiki report & and record YouTube video.
 
-### Screenshots of the link:
-
+### Screenshots of AWS Bucket:
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/account_bucket.png)
 ### Screenshots of the link:
 <br>**Link on desktop.**<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/from%20browser.png)
