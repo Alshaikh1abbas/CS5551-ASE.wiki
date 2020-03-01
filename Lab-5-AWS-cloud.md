@@ -26,8 +26,12 @@
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/from%20phone.PNG)
 
 ### Object URL:<br>
-https://ase5551.s3.us-east-2.amazonaws.com/WeatherWebPage.html
+Abbas Link : https://ase5551.s3.us-east-2.amazonaws.com/WeatherWebPage.html
+<br>
+Claude Link : 
+https://aloumon1978.s3.us-east-2.amazonaws.com/Weather+Web+Page/Weather+Web+Page.html
 <br><br>
+
 
 ### For video check this link below : 
 [Click Link](https://youtu.be/7Mu-0rdZ6Pw)
