@@ -41,19 +41,16 @@ Empty home page (main page or tab 2)<br>
 No Activities yet<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P3home.png)
 
+
+
 ## Part 3: Testing.
 Look up for item<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P4home.png)
-show more info in this item<br>
+<br>Show more info in this item<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P5home.png)
 
 
-### Screenshots:
-<br>**Login & Registration Activities**<br>
 
-<br><br>**A Main page**<br>
-
-<br><br>**A Main page**<br>
 
 
 ### For video check this link below : 
