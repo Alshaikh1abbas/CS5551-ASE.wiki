@@ -48,9 +48,9 @@ Login page<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P5home.png)
 
 ### Implementation
-1. In [ 1st picture ] you will see the price from walmart lab & Google Cloud Vision using API.
+1. In [ 2nd picture ] you will see the price from walmart lab & Google Cloud Vision using API.
 <br>The another price api we using for product, it will gives the product price info when you type some word of the product name.
-2. In [ 1st picture ]The another price api we using for product, it will gives the product price info when you type some word of the product name.
+2. In [ 3rd picture ]The another price api we using for product, it will gives the product price info when you type some word of the product name.
 3. Now, the code for API request part<br>
 <pre>searchapiItems(apiItemsName) {
     var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query='+encodeURI(apiItemsName);
