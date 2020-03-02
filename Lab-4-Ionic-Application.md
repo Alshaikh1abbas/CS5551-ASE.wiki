@@ -57,8 +57,8 @@ Login page<br>
     `this.data = this.http.get(url).map(ite => (<any>ite));`
     `var response = this.data;`
     `return response; }`
-4. For the testing part.
-`import { async, TestBed } from "@angular/core/testing";
+4. For the testing part.<br>
+<xmp>import { async, TestBed } from "@angular/core/testing";
 import { IonicModule, Platform } from "ionic-angular";
 import { StatusBar } from "@ionic-native/status-bar";
 import { SplashScreen } from "@ionic-native/splash-screen";
@@ -90,7 +90,7 @@ describe("MyApp Component", () => {
     expect(component.pages.length).toBe(14);  });
   it("root should be tutorial", () => {
 //console.log(component);
-  expect(component.rootPage).toBe('TutorialPage');  }); });`
+  expect(component.rootPage).toBe('TutorialPage');  }); });</xmp>
 
 
 ### For video check this link below : 
