@@ -89,8 +89,8 @@ describe("MyApp Component", () => {
   it("should have 14 pages", () => {
     expect(component.pages.length).toBe(14);  });
   it("root should be tutorial", () => {
-//console.log(component);
-  expect(component.rootPage).toBe('TutorialPage');  }); });</xmp>
+//console.log(component);<pre>
+  expect(component.rootPage).toBe('TutorialPage');  }); });</pre>
 
 
 ### For video check this link below : 
