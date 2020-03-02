@@ -1,12 +1,11 @@
 ## Simple Ionic Application
 
-
 ### Team Lab Details:
 * **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 * **Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
 ### Requirements:
-<br>_Create a simple ionic application using any of the ionic templates<br>_
+Create a simple ionic application using any of the ionic templates<br>_
 _[tabs, sidemenu] and Make changes to the template to display_
 <br><br>**1. Login and Registration Activities.**
 <br>The application must have a sign up and login activities.
@@ -102,5 +101,4 @@ describe("MyApp Component", () => {
 
 
 ### Conclusion:
-In conclusion, we were able to do Lab 2 with some help and learn how to use API and bootstrap in webstorm app.  
-
+In conclusion, we were able to do Lab 4 after we failed many times. However, with some help we did it finally .Also, we  learn how to use API and with ionic in WebStorm app.
