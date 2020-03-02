@@ -51,14 +51,14 @@ Login page<br>
 1. In [ 1st picture ] you will see the price from walmart lab & Google Cloud Vision using API.
 <br>The another price api we using for product, it will gives the product price info when you type some word of the product name.
 2. In [ 1st picture ]The another price api we using for product, it will gives the product price info when you type some word of the product name.
-3. Now, the code for API request part
-`searchapiItems(apiItemsName) {`
-    `var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query='+encodeURI(apiItemsName);`
-    `this.data = this.http.get(url).map(ite => (<any>ite));`
-    `var response = this.data;`
-    `return response; }`
+3. Now, the code for API request part<br>
+<pre>searchapiItems(apiItemsName) {
+    var url = 'http://api.walmartlabs.com/v1/search?apiKey=vwtzj6yrpv53yrp62squshbm&lsPublisherId={Your%20LinkShare%20Publisher%20Id}&query='+encodeURI(apiItemsName);
+    this.data = this.http.get(url).map(ite => (<any>ite));
+    var response = this.data;
+    return response; }</pre>
 4. For the testing part.<br>
-<xmp>import { async, TestBed } from "@angular/core/testing";
+<pre>import { async, TestBed } from "@angular/core/testing";
 import { IonicModule, Platform } from "ionic-angular";
 import { StatusBar } from "@ionic-native/status-bar";
 import { SplashScreen } from "@ionic-native/splash-screen";
@@ -89,7 +89,7 @@ describe("MyApp Component", () => {
   it("should have 14 pages", () => {
     expect(component.pages.length).toBe(14);  });
   it("root should be tutorial", () => {
-//console.log(component);<pre>
+//console.log(component);
   expect(component.rootPage).toBe('TutorialPage');  }); });</pre>
 
 
