@@ -28,13 +28,11 @@ _[tabs, sidemenu] and Make changes to the template to display_
 7. Run the app and take screenshots.
 8. Finally, created wiki report & and record YouTube video.
 
-
 ## Part 1: Login and Registration Activities.
 Login & Signup page<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P1Login_Signup.png)
-Login page<br>
+<br>Login page<br>
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P2login.png)
-
 
 ## Part 2: A Main page.
 <br>Empty home page (main page or tab 2)<br>
