@@ -22,10 +22,31 @@ _[tabs, sidemenu] and Make changes to the template to display_
 1. install ionic lab.
 2. create app with ionic lab.
 3. Login and Registration Activities.
-4. Redesign the Main page.
-5. Testing the app login and pages.
-6. Run the app and take screenshots.
-7. Finally, created wiki report & and record YouTube video.
+4. create more pages with ionic lab.
+5. Redesign the Main page.
+6. Testing the app login and pages.
+7. Run the app and take screenshots.
+8. Finally, created wiki report & and record YouTube video.
+
+
+## Part 1: Login and Registration Activities.
+Login & Signup page<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P1Login_Signup.png)
+Login page<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P2login.png)
+
+
+## Part 2: A Main page.
+Empty home page (main page or tab 2)<br>
+No Activities yet<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P3home.png)
+
+## Part 3: Testing.
+Look up for item<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P4home.png)
+show more info in this item<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_4/screenshots/P5home.png)
+
 
 ### Screenshots:
 <br>**Login & Registration Activities**<br>
