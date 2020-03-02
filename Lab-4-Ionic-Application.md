@@ -27,7 +27,6 @@ _[tabs, sidemenu] and Make changes to the template to display_
 6. Run the app and take screenshots.
 7. Finally, created wiki report & and record YouTube video.
 
-
 ### Screenshots:
 <br>**Login & Registration Activities**<br>
 
@@ -37,8 +36,11 @@ _[tabs, sidemenu] and Make changes to the template to display_
 
 
 ### For video check this link below : 
-[Click Link](======)
-
+[Click Link](https://youtu.be/aef6q140QEw)
+<br>
+### Source Code: 
+https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_4/MyApp
+<br>
 ### All Codes & Files in this link below : 
 [Click Link](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_4)
 
