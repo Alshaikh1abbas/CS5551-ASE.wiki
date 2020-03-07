@@ -9,19 +9,19 @@
 • No UI is needed, create functions using the given source code & express framework
 
 ### Workflow:
-Step 1:<br>
+**Step 1:**<br>
 Create a simple Express App that serves “Hello World”, Open terminal/command prompt and type “npm” or “npm -v” to check the installation • Create a new directory -> npm init or use an existing node directory • To install Express • Create a file index.js as shown below • From the terminal, run “node index.js” • App responds with “Hello World!” for requests to the root URL (/) • • This is the proof that the API is created , and that we can communicate with it via the hello endpoint. The CRUD can be built on this structure in the following steps
 
-Step 2:<br>
+**Step 2:**<br>
 Installing lodash and Yarg package, Install npm package ‘lodash’ Using command $npm i - - lodash save • Installing yargs Using command $npm i - - yarg save
 
-Step 3:<br>
+**Step 3:**<br>
 Create CRUD, In this case we use the command const
 
-Step 4:<br>
+**Step 4:**<br>
 Creating method, adding a new customer, we use the command ‘add’ • listing all the customers, we use the command ‘list’ list, fetch • updating a customer We use the command ‘fetch’ and ‘Save’ • deleting a customer. In this case, we use the command ‘Delete’
 
-Step 5:<br>
+**Step 5:**<br>
 Using Yarg modules, It is the same process and coding with just require(yarg)
 
 ### For video check this link below :
