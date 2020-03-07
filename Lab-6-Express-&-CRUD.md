@@ -28,7 +28,7 @@ Using Yarg modules, It is the same process and coding with just require(yarg)
 [Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
 
 ### All Codes & Files in this link below :
-[Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
+[Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_6)
 
 ### Conclusion: 
 In conclusion, we were able to create an API and learn how to perform a CRUD using Node.js and Express.
