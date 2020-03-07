@@ -22,10 +22,10 @@ Creating method, adding a new customer, we use the command ‘add’ • listing
 **Step 5:**<br>
 Using Yarg modules, It is the same process and coding with just require(yarg)
 
-### For video check this link below :
+### For video check this link below:
 [Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
 
-### All Codes & Files in this link below :
+### Source Code:
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_6)
 
 ### Conclusion: 
