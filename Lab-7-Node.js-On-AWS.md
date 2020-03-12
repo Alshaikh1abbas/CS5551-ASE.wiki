@@ -28,4 +28,4 @@
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_7)
 
 ### Conclusion: 
-In conclusion, we were able to create an API and learn how to perform a CRUD using Node.js and Express.
+In conclusion, we were able to create and do Lab7 and was easy, and learned how to deploy a Node.js application On AWS EC2 Server and complete the lab 7 as asked.
