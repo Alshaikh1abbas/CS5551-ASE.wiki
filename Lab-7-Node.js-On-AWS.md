@@ -18,9 +18,8 @@
 <br>
 
 ## Step-By-Step: 
-<br>
+
 **Here is list of screenshot displaying steps & some results at end.**
-<br>
 1. Create account on aws.
 - After creating the account and providing all the required information and fill the signup form we jump to next step.
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p1.png)<br><br>
