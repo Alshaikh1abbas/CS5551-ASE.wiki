@@ -17,15 +17,29 @@
 7. Keep App running using Pm2
 
 
-### Screenshots :
-![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_5/account_bucket.png)
+### Screenshots :<br>
+**Here is list of screenshot displaying steps & some results at end.**<br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p1.png)<br><br>
 
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p2.png)<br><br>
+
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p3.png)<br><br>
+
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p4.png)<br><br>
+
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p5.png)<br><br>
+
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p6.png)<br><br>
 
 ### For video check this link below:
 [Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
 
 ### Source Code:
+[Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/source%20code.txt)
+
+### All other files:
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_7)
+
 
 ### Conclusion: 
 In conclusion, Finally, I can access the app on my browser!! We were able to create and do Lab7 and was easy, and learned how to deploy a Node.js application On AWS EC2 Server and complete the lab 7 as asked.
