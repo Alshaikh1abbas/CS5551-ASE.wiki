@@ -16,7 +16,8 @@
 6. Start the node.js app
 7. Keep App running using Pm2
 
-### Step-By-Step::<br>
+<br>
+### Step-By-Step:<br>
 **Here is list of screenshot displaying steps & some results at end.**<br>
 
 1. Create account on aws.
@@ -57,7 +58,7 @@
 - 'sudo pm2 start app.js'
 - 'sudo pm2 startup'
 - 'PM2 list'
-![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p6.png)<br><br>
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p7.png)<br><br>
 
 **Note: These pictures were ordered consecutively according to the above mentioned steps.** <br>
 
