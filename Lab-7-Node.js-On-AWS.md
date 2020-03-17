@@ -31,6 +31,9 @@
 
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p6.png)<br><br>
 
+**Note: These pictures were ordered consecutively according to the above mentioned steps.**
+
+<br>
 ### For video check this link below:
 [Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
 
