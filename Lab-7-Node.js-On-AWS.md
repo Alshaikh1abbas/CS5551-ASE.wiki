@@ -15,9 +15,9 @@
 5. Install Git and clone repository from GitHub
 6. Start the node.js app
 7. Keep App running using Pm2
-
 <br>
-### Step-By-Step ;
+
+## Step-By-Step: 
 <br>
 **Here is list of screenshot displaying steps & some results at end.**
 <br>
@@ -59,8 +59,7 @@
 - 'sudo pm2 start app.js'
 - 'sudo pm2 startup'
 - 'PM2 list'
-![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/P7.png)<br><br>
-
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/P7.png)<br>
 **Note: These pictures were ordered consecutively according to the above mentioned steps.** <br>
 
 
