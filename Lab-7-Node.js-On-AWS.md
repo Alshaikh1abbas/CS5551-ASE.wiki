@@ -23,49 +23,43 @@
 - After creating the account and providing all the required information and fill the signup form we jump to next step.
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p1.png)<br><br>
 
+2. Launch an EC2 instance.
+- We had  choose Amazon Machine Image for launching our instance.
+- And Next Add Storage button.
+- After generating the key pair we clicked on Launch Instances button.
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p2.png)<br><br>
 
+3. SSH into your instance.
+- we used putty app to be connected with our EC2 remote server.
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p3.png)<br><br>
 
+4. Install Node.js.
+- Then, we installed node by typing “node  -v ” on our terminal, and showed we on  v12.4.0 on terminal.
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p4.png)<br><br>
 
+5. Install Git and clone repository from GitHub.
+- as we did in prevous labs we installed and git and clone from github too.
+- Now the command to install was 'sudo apt-get install git'
+- Then, CLONE APP ON SERVER.
+'git clone https://aemwaqas60@bitbucket.org/aemwaqas60/node-basics.git'
+- After cloning the repository, we run 'cd node-basics' command.  
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p5.png)<br><br>
 
+6. Start the node.js app.
+- Now, we run the following command inside our project directory:
+- 'npm install'
+- 'node app.js'
+![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p6.png)<br><br>
+
+7. Keep App running using Pm2.
+- Finally, access the web after typing those commands in same order.
+- 'npm install pm2 -g'
+- 'sudo pm2 start app.js'
+- 'sudo pm2 startup'
+- 'PM2 list'
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/p6.png)<br><br>
 
 **Note: These pictures were ordered consecutively according to the above mentioned steps.** <br>
-
-
-
-
-2-Launch an EC2 instance.
-- We had  choose Amazon Machine Image for launching our instance.
--And Next Add Storage button.
-- After generating the key pair we clicked on Launch Instances button.
-3-SSH into your instance.
-- we used putty app to be connected with our EC2 remote server
-4-Install Node.js.
-- Then, we installed node by typing “node  -v ” on our terminal, and showed we on  v12.4.0 on terminal.
-5-Install Git and clone repository from GitHub.
-- as we did in prevous labs we installed and git and clone from github too.
-- Now the command to install was 
-'sudo apt-get install git'
--Then, CLONE APP ON SERVER
-'git clone https://aemwaqas60@bitbucket.org/aemwaqas60/node-basics.git'
-- After cloning the repository, we run 'cd node-basics' command.  
-6-Start the node.js app.
-- Now, we run the following command inside our project directory:
-'npm install'
-'node app.js'
-7-Keep App running using Pm2.
--Finally, access the web after typing those commands in same order.
-'npm install pm2 -g'
-'sudo pm2 start app.js'
-'sudo pm2 startup'
-'PM2 list'
-
-
-
 
 
 ### For video check this link below:
