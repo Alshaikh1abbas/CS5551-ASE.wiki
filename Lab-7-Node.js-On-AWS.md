@@ -17,8 +17,8 @@
 7. Keep App running using Pm2
 
 <br>
-### Step-By-Step:<br>
-**Here is list of screenshot displaying steps & some results at end.**<br>
+### Step-By-Step:
+<br> **Here is list of screenshot displaying steps & some results at end.**<br>
 
 1. Create account on aws.
 - After creating the account and providing all the required information and fill the signup form we jump to next step.
