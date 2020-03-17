@@ -6,6 +6,7 @@
 
 ### Requirements:
 • How to Deploy a Node.js Application On AWS EC2 Server?
+• Create a MongoDB and connect to it with local machine or EC2?
 
 ### Workflow (STEPS):
 1. Create account on aws
