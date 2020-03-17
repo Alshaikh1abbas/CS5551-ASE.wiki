@@ -28,4 +28,4 @@
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_7)
 
 ### Conclusion: 
-In conclusion, we were able to create and do Lab7 and was easy, and learned how to deploy a Node.js application On AWS EC2 Server and complete the lab 7 as asked.
+In conclusion, Finally, I can access the app on my browser!! We were able to create and do Lab7 and was easy, and learned how to deploy a Node.js application On AWS EC2 Server and complete the lab 7 as asked.
