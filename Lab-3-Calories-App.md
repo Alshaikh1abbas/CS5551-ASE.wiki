@@ -16,8 +16,6 @@ A user needs to login to view the home page with part-2.<br>
           Calories and serving weight in grams<br>
 3. Use Text to speech API using url-2 to speak out the searched keyword<br>
 
-
-
 ### Workflow:
 1. 1st, create html web page and customize it 
 2. App Files Our application is based on those following angular files.
