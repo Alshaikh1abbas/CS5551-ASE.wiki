@@ -14,7 +14,10 @@ shttps://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 
 ### Workflow:
 **Step 1:**<br>
-Create a simple Express App t.
+First we need to create an IAM User in our AWS Account.<br>
+Installing AWS CLI is needed for completing the lab 10.<br>
+To make sure we installed we had to run this command 'C:\> aws --version' . <br>
++++++++++++screen shooot 
 
 **Step 2:**<br>
 
