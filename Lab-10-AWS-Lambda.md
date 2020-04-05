@@ -24,10 +24,10 @@ Create CRUD, In this case we use the command const
 
 
 ### For video check this link below:
-[Click Here](https://www.youtube.com/watch?v=GFZpRWZ2BJ4&feature=youtu.be)
+[Click Here](  )
 
 ### Source Code:
-[Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_6)
+[Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_10)
 
 ### Conclusion: 
 In conclusion, we were able to do lab 10 and do AWS Lambda. 
