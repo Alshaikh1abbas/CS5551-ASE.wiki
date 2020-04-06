@@ -9,8 +9,8 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html
 https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html
 3. Configure aws cli. <br>
 https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html
-4. (Optional) Create the AWS serverless backend following below step. <br>
-shttps://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
+4. (Optional) Create the AWS serverless backend following below steps. <br>
+https://docs.aws.amazon.com/lambda/latest/dg/with-s3-example.html
 
 ### Workflow:
 **Step 1:**<br>
