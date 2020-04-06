@@ -29,6 +29,15 @@ Create CRUD, In this case we use the command const
 
 
 
+create-group
+
+
+Creating Multiple Profiles
+aws configure --profile produser
+
+setting the profile to default with this command <br>
+aws s3 ls <br>
+
 **Step 4:**<br>
 creating group named as "Lab10" with this command below: <br>
  'aws iam create-group --group-name Lab10' <br>
