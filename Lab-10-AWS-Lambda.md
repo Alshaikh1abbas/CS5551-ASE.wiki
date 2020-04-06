@@ -29,6 +29,11 @@ Create CRUD, In this case we use the command const
 
 
 
+**Step 4:**<br>
+creating group named as "Lab10" with this command below: <br>
+ 'aws iam create-group --group-name Lab10' <br>
+
+
 ### For video check this link below:
 [Click Here](  )
 
