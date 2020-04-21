@@ -8,7 +8,7 @@
 • How to Deploy a Node.js Application On AWS EC2 Server?
 • Create a MongoDB and connect to it with local machine or EC2?
 
-### Lab 7: Requirements:
+### Lab 8: Requirements:
 • Sign up for MongoDB Atlas.
 • Cluster creation.
 • Cluster Connection.
