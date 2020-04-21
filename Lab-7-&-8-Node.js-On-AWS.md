@@ -4,18 +4,29 @@
 * **Abbas Alshaikh https://github.com/Alshaikh1abbas/CS5551-ASE**
 * **Claude Aloumon https://github.com/aloumon/CS5551-ASE**
 
-### Requirements:
+### Lab 7: Requirements:
 • How to Deploy a Node.js Application On AWS EC2 Server?
 • Create a MongoDB and connect to it with local machine or EC2?
 
+### Lab 7: Requirements:
+• Sign up for MongoDB Atlas.
+• Cluster creation.
+• Cluster Connection.
+• Connection to application.
+• Creating Collection.
+• Database Creation.
+• creation of the API using post/get/ method.
+
+
 ### Workflow (STEPS):
-1. Create account on aws
-2. Launch an EC2 instance
-3. SSH into your instance
-4. Install Node.js
-5. Install Git and clone repository from GitHub
-6. Start the node.js app
-7. Keep App running using Pm2
+1. Create account on aws.
+2. Launch an EC2 instance.
+3. SSH into your instance.
+4. Install Node.js.
+5. Install Git and clone repository from GitHub.
+6. Start the node.js app.
+7. Keep App running using Pm2.
+8. Follow the lab 8 steps.
 <br>
 
 ## Step-By-Step: 
@@ -62,7 +73,6 @@
 ![](https://github.com/Alshaikh1abbas/CS5551-ASE/blob/master/Lab_7/P7.png)<br>
 **Note: These pictures were ordered consecutively according to the above mentioned steps.** <br>
 
-
 ### For video check this link below:
 [Click Here](https://www.youtube.com/watch?v=A-F-Qkx8lJ4&feature=youtu.be)
 
@@ -71,6 +81,10 @@
 
 ### All other files:
 [Click Here](https://github.com/Alshaikh1abbas/CS5551-ASE/tree/master/Lab_7)
+
+### Close stpes on Lab 8: 'my partner wiki'.
+[Click Here](https://github.com/aloumon/CS5551-ASE/wiki/Lab-8)
+
 
 ### Conclusion: 
 In conclusion, Finally, I can access the app on my browser!! We were able to create and do Lab7 and was easy and was next step of lab 6. Also, we learned how to deploy a Node.js application On AWS EC2 Server and complete the lab 7 as asked.
