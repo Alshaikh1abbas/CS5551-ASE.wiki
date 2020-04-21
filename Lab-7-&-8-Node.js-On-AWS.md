@@ -9,14 +9,14 @@
 • Create a MongoDB and connect to it with local machine or EC2?
 
 ### Lab 8: Requirements:
-• Sign up for MongoDB Atlas.
-• Cluster creation.
-• Cluster Connection.
-• Connection to application.
-• Creating Collection.
-• Database Creation.
-• creation of the API using post/get/ method.
-
+1. Execute following command:
+• Sign up for MongoDB Atlas.<br>
+• Cluster creation.<br>
+• Cluster Connection.<br>
+• Connection to application.<br>
+• Creating Collection.<br>
+• Database Creation.<br>
+• creation of the API using post/get/ method.<br><br>
 
 ### Workflow (STEPS):
 1. Create account on aws.
