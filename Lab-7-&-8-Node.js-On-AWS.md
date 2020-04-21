@@ -9,7 +9,7 @@
 • Create a MongoDB and connect to it with local machine or EC2?
 
 ### Lab 8: Requirements:
-1. Execute following command:
+1. Execute following command:<br>
 • Sign up for MongoDB Atlas.<br>
 • Cluster creation.<br>
 • Cluster Connection.<br>
